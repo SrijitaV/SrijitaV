@@ -6,7 +6,7 @@
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=667eea" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=SrijitaV&style=flat-square&color=667eea" alt="Profile Views" />
 </div>
 
 <br/>
@@ -120,14 +120,16 @@ understanding how software works, and building useful things.
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SrijitaV&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=SrijitaV&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
-<br/>
+
+
+
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SrijitaV&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrijitaV&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
