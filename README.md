@@ -33,8 +33,7 @@
 ### 💫 About Me
 
 ```text
-A computer science postgraduate who enjoys solving problems,
-understanding how software works, and building useful things.
+A computer science postgraduate who enjoys solving problems, understanding how software works, and building useful things.
 ```
 
 - 🎓 **Education:** M.Tech in Computer Science and Engineering at IIIT Bhubaneswar
